@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "ajv": "^8.21.0",
+    "ajv-formats": "^3.0.1",
+    "ajv-formats-draft2019": "^1.6.1",
+    "markdownlint-cli2": "^0.18.1",
+    "prettier": "^3.10.3"
+  },
+  "name": "stac-extension-measurement-reference",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "npm run lint && node test/validation.js",
+    "lint": "prettier --check \"examples/*.json\" json-schema/schema.json package.json test/validation.js && markdownlint-cli2 README.md CHANGELOG.md"
+  },
+  "private": true
+}
